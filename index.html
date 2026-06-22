@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Cumpleaños</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Georgia", serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #ffd6e0, #fff1f5, #ffe4ec);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 30px;
+      overflow-x: hidden;
+    }
+
+    .contenedor {
+      width: 100%;
+      max-width: 880px;
+      background: #fffdf9;
+      padding: 55px;
+      border-radius: 25px;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+      position: relative;
+      border: 2px solid #f4b6c2;
+      animation: aparecer 1.2s ease;
+    }
+
+    .contenedor::before {
+      content: "🎂";
+      position: absolute;
+      top: -32px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #ff7fa3;
+      color: white;
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      box-shadow: 0 8px 20px rgba(255, 127, 163, 0.5);
+    }
+
+    h1 {
+      text-align: center;
+      color: #c94f7c;
+      font-size: 42px;
+      margin-bottom: 12px;
+      font-family: "Brush Script MT", cursive;
+    }
+
+    .subtitulo {
+      text-align: center;
+      color: #8a5a68;
+      font-size: 20px;
+      margin-bottom: 35px;
+      font-style: italic;
+    }
+
+    .carta {
+      color: #4b3b3b;
+      font-size: 20px;
+      line-height: 1.9;
+      text-align: justify;
+    }
+
+    .carta p {
+      margin-bottom: 18px;
+    }
+
+    .firma {
+      margin-top: 35px;
+      text-align: right;
+      color: #c94f7c;
+      font-size: 22px;
+      font-style: italic;
+    }
+
+    .decoracion {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 28px;
+      color: #ff7fa3;
+      letter-spacing: 8px;
+    }
+
+    .globos {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: -1;
+      opacity: 0.45;
+    }
+
+    .globo {
+      position: absolute;
+      bottom: -80px;
+      font-size: 42px;
+      animation: subir 9s linear infinite;
+    }
+
+    .globo:nth-child(1) {
+      left: 10%;
+      animation-delay: 0s;
+    }
+
+    .globo:nth-child(2) {
+      left: 25%;
+      animation-delay: 2s;
+    }
+
+    .globo:nth-child(3) {
+      left: 70%;
+      animation-delay: 1s;
+    }
+
+    .globo:nth-child(4) {
+      left: 85%;
+      animation-delay: 4s;
+    }
+
+    @keyframes aparecer {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes subir {
+      from {
+        transform: translateY(0);
+      }
+
+      to {
+        transform: translateY(-120vh);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .contenedor {
+        padding: 40px 25px;
+      }
+
+      h1 {
+        font-size: 34px;
+      }
+
+      .subtitulo {
+        font-size: 17px;
+      }
+
+      .carta {
+        font-size: 17px;
+        line-height: 1.7;
+      }
+
+      .firma {
+        font-size: 19px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="globos">
+    <div class="globo">🎈</div>
+    <div class="globo">🎉</div>
+    <div class="globo">🎈</div>
+    <div class="globo">✨</div>
+  </div>
+
+  <main class="contenedor">
+    <h1>Feliz Cumpleaños</h1>
+    <p class="subtitulo">Para una persona muy especial en mi vida</p>
+
+    <section class="carta">
+      <p>
+        En este día tan especial, no quería dejar pasar la oportunidad de decirte
+        lo importante que eres para mí.
+      </p>
+
+      <p>
+        A lo largo del tiempo, te has convertido en mucho más que una amiga.
+        Te considero una hermana, una de esas personas que la vida pone en nuestro
+        camino para acompañarnos, apoyarnos y compartir momentos que jamás se olvidan.
+        Gracias por estar presente en las buenas y en las malas, por escucharme,
+        por tus consejos, tus risas y por cada recuerdo que hemos construido juntos.
+      </p>
+
+      <p>
+        Admiro la gran persona que eres: tu bondad, tu alegría, tu fuerza y la forma
+        en que siempre logras sacar una sonrisa a quienes te rodean. Tenerte en mi vida
+        es un regalo que valoro muchísimo.
+      </p>
+
+      <p>
+        Hoy deseo que tengas un cumpleaños lleno de alegría, amor, sorpresas bonitas
+        y momentos inolvidables. Que la vida te devuelva todo lo bueno que das y que
+        nunca te falten razones para sonreír.
+      </p>
+    </section>
+
+    <div class="firma">
+      Con mucho cariño.
+    </div>
+
+    <div class="decoracion">
+      🎂 ❤ 🎉
+    </div>
+  </main>
+</body>
+</html>
